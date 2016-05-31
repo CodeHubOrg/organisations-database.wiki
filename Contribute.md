@@ -1,7 +1,5 @@
-## How to contribute
-
-What if you are a beginner at JavaScript and what to catch up? This is a guide with resources that have been useful to members of our group. The only prerequisite is knowing the basics, from then on you should benefit from listening to presentations, taking part in pair programming and code reviews or just program on parts of the app, or your own project, on your own. 
-
+## Prerequisites
+What if you are a beginner at JavaScript and what to catch up? This is a guide with resources that have been useful to members of our group. The only prerequisite is knowing the basics, from then on you should benefit, and also be able to contribute, to start with perhaps just by asking questions, then by actively coding on the project. 
 
 ### 1. JavaScript Basics
 - If you are completely new to coding, [Codecademy](https://www.codecademy.com/learn/javascript) is a good place to start. Ideally, don't only learn the JavaScript basics, but also HTML and CSS    
