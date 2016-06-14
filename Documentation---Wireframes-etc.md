@@ -1,4 +1,5 @@
-# A collection of Wireframes for our App 
+#Documentation
+## A collection of Wireframes for our App 
 
 ![Homepage](https://raw.githubusercontent.com/wiki/CodeHubOrg/organisations-database/wireframes/1-homepage.png)
 ![Resource List](https://raw.githubusercontent.com/wiki/CodeHubOrg/organisations-database/wireframes/2-resourceList.png)
