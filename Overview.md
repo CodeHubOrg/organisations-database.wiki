@@ -1,22 +1,17 @@
 ## Areas to work on 
 
-[Todo - display as a table]
-
-- Creating a UI - Wireframes, design 
-
-- Styleguide: decide whether to use CSS framework; build up a component library, "mini bootstrap"?
-
-- Map, with D3Js?
-
-- App Architecture - Decided on React and Redux
-
-- Tooling: So far Webpack 
-
-- Data Store - LokiJS
-
-- Create Server and API with Express
-
-- Hosting - Use preconfigured solution, or own? Nginx + Node?
+|Area|Technologies/Implementation|Who?
+|-----|------|-----|
+|**Presentation**|UI, Wireframes|Gicela, Amy|
+||CSS styles, framework?, component library||
+||Map/Data Visualisation|Anne, Matt||
+|**App Architecture**|Redux and React||
+||React Router|Ben|
+|**Server + API**|Node/Express|Oliver, Ben, Katja|
+|**Data Storage**|LokiJS|Michael|
+|**Tooling**|Webpack|(Katja)|
+|**Hosting**|Self-rolled (ngnx + Node?) or:||
+||Service like OpenShift or AWS||
 
 
 
