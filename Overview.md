@@ -12,8 +12,8 @@
 |**Data Storage**|**LokiJS**|_Michael_||
 |**Tooling**|Webpack|Dave, Katja||
 |**Testing**|**Mocha** and **Chai**|Dave||
-|**Continuous Integr.**|**Travis**|Dave||
 ||Libraries: expect, enzyme, deepfreeze|||
+|**Continuous Integr.**|**Travis**|Dave||
 |**Hosting**|Self-rolled (ngnx + Node?) or:|||
 ||Service like OpenShift or AWS||
 
