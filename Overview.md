@@ -4,12 +4,16 @@
 |-----|------|-----|
 |**Presentation**|UI, Wireframes|Gicela, Amy|
 ||CSS styles, framework?, component library||
-||Map/Data Visualisation|Anne, Matt||
-|**App Architecture**|Redux and React|Dave, _Paul_|
+||Map/Data Visualisation with **D3js**|Anne, Matt||
+||View layer React|everybody!|
+|**App Architecture**|**Redux** and **React**|Dave, _Paul_|
 ||React Router|Ben|
 |**Server + API**|Node/Express|Oliver, Ben, Katja|
-|**Data Storage**|LokiJS|_Michael_|
+|**Data Storage**|**LokiJS**|_Michael_|
 |**Tooling**|Webpack|Dave, Katja|
+|**Testing**|**Mocha** and **Chai**|Dave|
+|**Continuous Integr.**|**Travis**|Dave|
+||Libraries: expect, enzyme, deepfreeze||
 |**Hosting**|Self-rolled (ngnx + Node?) or:||
 ||Service like OpenShift or AWS||
 
