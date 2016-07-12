@@ -2,7 +2,7 @@
 
 The JS101 group started in February 2015. Since then we have moved from working through Eloquent JavaScript and its interactive exercises to looking at libraries and frameworks and building a project together. 
 
-We came up with the idea of creating a list of local independent stores in Bristol where you could look up where to get specific items, but we then decided to keep it more generic and call it an 'organisations database'. I think we are not quite sure yet what the organisations should be!
+We came up with the idea of creating a list of local independent stores in Bristol where you could look up where to get specific items, but we then decided to keep it more generic and call it an 'organisations database'. For now in fact we are using it to collect resources for learning JavaScript.
 
 ### Technologies we are using for this app: 
 - React    
