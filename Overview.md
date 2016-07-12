@@ -9,7 +9,7 @@
 ||React Router|Ben|
 |**Server + API**|Node/Express|Oliver, Ben, Katja|
 |**Data Storage**|LokiJS|_Michael_|
-|**Tooling**|Webpack|(Katja)|
+|**Tooling**|Webpack|Dave, Katja|
 |**Hosting**|Self-rolled (ngnx + Node?) or:||
 ||Service like OpenShift or AWS||
 
