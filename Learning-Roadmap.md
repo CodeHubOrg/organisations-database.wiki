@@ -2,7 +2,7 @@ A scratchpad of notes for ideas on a roadmap for learning Javascript.
 
 I might have strayed into other areas of web dev here. Maybe I've gone off-topic too far? [Tim.]
 
-You won't go far wrong with the FreeCodeCamp front end, Visualization and Back end certs.
+You won't go far wrong with the FreeCodeCamp Front end, Visualization and Back end certs.
 
 Basic Tooling and workspace set up: this was not explained well anywhere when I started learning. No-one even explained that an editor can be set to auto-save, or how to auto-reload a browser.
 
