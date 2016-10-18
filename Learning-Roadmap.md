@@ -37,6 +37,8 @@ Learn for loops, then don't spend too much time before replacing for loops where
 
 How to use Chrome Dev-Tools to debug and figure out what's happening in your code. also good for HTML and CSS errors and making changes.
 
+CodeWars is a good site for learning algorithms and how to think like a programmer.
+
 ## ES6 vs current
 
 Recognise the different syntax so don't get thrown off.
@@ -46,13 +48,17 @@ Recognise the different syntax so don't get thrown off.
 
 ## Front-End frameworks
 
-Biggest? are React (just the front end View framework, does not include a model or controller) and Angular 1 and 2 (full frameworks, distinct from one another)
+Most Popular? are React (just the front end View framework, does not include a model or controller) and Angular 1 and 2 (full frameworks, distinct from one another)
 
 ## Node.js
 
 Javascript on the back end, the server (rather than front end in the browser)
 
 Also required for NPM.
+
+## Express.js
+
+Goes alongside Node.js as a backend web application server framework for building web applications and API's.
 
 ## NPM
 
@@ -93,3 +99,11 @@ Mocha
 FTP
 SSH
 Flightplan
+
+## Databases
+
+Use LocalStorage for a stepping stone between the basics and full databases. Stores data persistently (or per session) in the browser in a format like a javascript object. You 'stringify' the object before storing in LocalStorage, as LocalStorage can only store strings, and de-stringify or parse back to an object when you read from LocalStorage to convert back into an object.
+
+MongoDB is a 'document' type database; it uses JSON style data objects, so will feel familiar to working with javascript objects. Taught by FreeCodeCamp.
+
+SQL type databases, like PostgreSQL. The traditional style of database with tables and SQL.
