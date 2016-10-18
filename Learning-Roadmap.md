@@ -1,0 +1,93 @@
+You won't go far wrong with the FreeCodeCamp front end, Visualization and Back end certs.
+
+Tooling: this was not well explained
+
+## Windows/Mac/Linux
+
+It is far easier to code with Linux/Mac OS.
+
+## Editor wars
+
+Get a code editor with syntax highlighting, and ideally code snippets/completion. Good options are Emacs? Atom, Sublime(nag screens), Microsoft Visual Code.
+
+Code editor should be able to save automatically, without having to CTRL+S all the time.
+
+## HTML
+
+How to view changes and get the page to auto-reload. Atom has a package for this. There are browser reload extensions also.
+
+## CSS
+
+Responsive Design
+
+More advanced CSS users use SASS
+
+Bootstrap
+Flexbox
+
+## Core Javascript
+
+Recognising the differences between OOP and Functional styles when you see them
+
+Recognising function declarations vs function statements
+
+Learn for loops, then don't spend too much time before replacing for loops where possible with array.map, array.reduce, array.filter, array.filter, array.some, array.splice, array.slice
+
+How to use Chrome Dev-Tools to debug and figure out what's happening in your code. also good for HTML and CSS errors and making changes.
+
+## ES6 vs current
+
+Recognise the different syntax so don't get thrown off.
+
+## jQuery or its JS vanilla equivalent is how you get your JS to actually make changes to the page
+
+
+## Front-End frameworks
+
+Biggest? are React (just the front end View framework, does not include a model or controller) and Angular 1 and 2 (full frameworks, distinct from one another)
+
+## Node.js
+
+Javascript on the back end, the server (rather than front end in the browser)
+
+Also required for NPM.
+
+## NPM
+
+Node Package Manager
+
+Installs modules and dependencies for your apps.
+
+e.g. Nodemon for restarting dev server after each change
+Express, a back end framework
+Babel, converting versions of Javascript
+
+## Webpack or other task runner apps (Grunt & Gulp on the decline)
+
+run various tasks on the code prior to viewing the output or putting into production, e.g. converting code from one version of the language to another, compiling SASS to CSS, compacting multiple files into one, minifying code.
+
+## Beginner Ah-Ha! moments
+
+- That there is always an output (return value) of a statement/function and this is what is used when chaining one output to be the input of the next procedure.
+- To think of functions in terms of an input, and some output. Does the function work entirely with what's passed in as an argument/s (, and spit out something new, like an object or primitive value, does it use something from elsewhere, for example grabbing a global variable, and does it make a change to some other thing in its outside world, or does it use a combination of these inputs/outputs. Relationships here to pure functions and mutating values: pros and cons. Don't know why I didn't pick up on this for sooo long.
+- Two types: primitives and objects. The difference between passing a value (primitives) and passing a reference (objects), and the effect that has when functions make changes to these types.
+- W3Schools is not as evil as the pros will have you believe. MDN might be the one-true-source but is not as easy to understand much of the time. Use both.
+- Synchronous and Asynchronous Javascript. How to spot the difference and recognise when your code might not be working because of Asynchronous nature. 
+- Callbacks, related to Async. Recognising and understanding the basics of what they're doing.
+- jQuery or its JS vanilla equivalent is how you get your JS to actually make changes to the page.
+
+
+
+## Version control
+
+Git
+
+## Testing
+
+Mocha
+
+## Uploading to a server: Deployment
+
+FTP
+SSH
+Flightplan
