@@ -20,7 +20,7 @@ Everyone has favourites, try a few.
 
 ## HTML
 
-How to view changes and get the page to auto-reload. Atom has a package for this. There are browser reload extensions also.
+How to view changes and get the page to auto-reload. Atom has a package for this. There are browser reload extensions also. Once you get to frameworks/npm they also have more advanced server and browser reloaders included.
 
 ## CSS
 
