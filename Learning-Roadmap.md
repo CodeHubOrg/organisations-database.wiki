@@ -1,16 +1,18 @@
 You won't go far wrong with the FreeCodeCamp front end, Visualization and Back end certs.
 
-Tooling: this was not well explained
+Basic Tooling and workspace set up: this was not explained well anywhere when I started learning. No-one even explained that an editor can be set to auto-save, or how to auto-reload a browser.
 
 ## Windows/Mac/Linux
 
-It is far easier to code with Linux/Mac OS.
+It is far easier to get set up, install applications etc with Linux/Mac OS.
 
 ## Editor wars
 
 Get a code editor with syntax highlighting, and ideally code snippets/completion. Good options are Emacs? Atom, Sublime(nag screens), Microsoft Visual Code.
 
 Code editor should be able to save automatically, without having to CTRL+S all the time.
+
+Everyone has favourites, try a few.
 
 ## HTML
 
