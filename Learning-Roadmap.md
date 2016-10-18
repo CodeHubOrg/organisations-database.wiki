@@ -43,12 +43,11 @@ How to use Chrome Dev-Tools to debug and figure out what's happening in your cod
 
 CodeWars is a good site for learning algorithms and how to think like a programmer.
 
-## ES6 vs current
+## ES6 vs current version
 
 Recognise the different syntax so don't get thrown off.
 
-## jQuery or its JS vanilla equivalent is how you get your JS to actually make changes to the page
-
+Babel can be used to allow you to write ES6 and 'transpile' down to a lower version of Javascript for the production deployment.
 
 ## Front-End frameworks
 
@@ -81,13 +80,14 @@ run various tasks on the code prior to viewing the output or putting into produc
 ## Beginner Ah-Ha! moments
 
 - That there is always an output (return value) of a statement/function and this is what is used when chaining one output to be the input of the next function.
+- Understanding strings vs arrays and objects, and that there are a core handful of different methods for each type that you will use over and over again. Learn these handful for each type, what parameters they have, what they expect in, what they do to the things passed in, and what they output. Learn whether the method mutates the input, or returns a new object.
 - To think of functions in terms of an input, and some output. Does the function work entirely with what's passed in as an argument/s (, and spit out something new, like an object or primitive value, does it use something from elsewhere, for example grabbing a global variable, and does it make a change to some other thing in its outside world, or does it use a combination of these inputs/outputs. Relationships here to pure functions and mutating values: pros and cons. Don't know why I didn't pick up on this for sooo long.
 - Two types: primitives and objects. The difference between passing a value (primitives) and passing a reference (objects), and the effect that has when functions make changes to these types.
+- jQuery or its JS vanilla equivalent is how you get your JS to actually make changes to the page (at least initially, until you learn a framework like React/Angular)
 - W3Schools is not as evil as the pros will have you believe. MDN might be the one-true-source but is not as easy to understand much of the time. Use both.
 - Synchronous and Asynchronous Javascript. How to spot the difference and recognise when your code might not be working because of Asynchronous nature. 
 - Callbacks, related to Async. Recognising and understanding the basics of what they're doing.
-- jQuery or its JS vanilla equivalent is how you get your JS to actually make changes to the page.
-- Functions can only output one thing. If you need more you have to wrap them up in an object, for example an array of values, or an object with key:value pairs to pass back out. The function on the outside that receives this object will need to extract the values to variables to continue to use them.
+- Functions can only output one thing. If you need to output several values you have to wrap them up in a single  object, for example an array of values, or an object with key:value pairs to pass back out. The function on the outside that receives this object will need to extract the values to variables to continue to use them.
 
 ## Version control
 
