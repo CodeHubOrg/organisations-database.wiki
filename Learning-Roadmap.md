@@ -1,3 +1,7 @@
+A scratchpad of notes for ideas on a roadmap for learning Javascript.
+
+I might have strayed into other areas of web dev here. Maybe I've gone off-topic too far? [Tim.]
+
 You won't go far wrong with the FreeCodeCamp front end, Visualization and Back end certs.
 
 Basic Tooling and workspace set up: this was not explained well anywhere when I started learning. No-one even explained that an editor can be set to auto-save, or how to auto-reload a browser.
@@ -76,15 +80,14 @@ run various tasks on the code prior to viewing the output or putting into produc
 
 ## Beginner Ah-Ha! moments
 
-- That there is always an output (return value) of a statement/function and this is what is used when chaining one output to be the input of the next procedure.
+- That there is always an output (return value) of a statement/function and this is what is used when chaining one output to be the input of the next function.
 - To think of functions in terms of an input, and some output. Does the function work entirely with what's passed in as an argument/s (, and spit out something new, like an object or primitive value, does it use something from elsewhere, for example grabbing a global variable, and does it make a change to some other thing in its outside world, or does it use a combination of these inputs/outputs. Relationships here to pure functions and mutating values: pros and cons. Don't know why I didn't pick up on this for sooo long.
 - Two types: primitives and objects. The difference between passing a value (primitives) and passing a reference (objects), and the effect that has when functions make changes to these types.
 - W3Schools is not as evil as the pros will have you believe. MDN might be the one-true-source but is not as easy to understand much of the time. Use both.
 - Synchronous and Asynchronous Javascript. How to spot the difference and recognise when your code might not be working because of Asynchronous nature. 
 - Callbacks, related to Async. Recognising and understanding the basics of what they're doing.
 - jQuery or its JS vanilla equivalent is how you get your JS to actually make changes to the page.
-
-
+- Functions can only output one thing. If you need more you have to wrap them up in an object, for example an array of values, or an object with key:value pairs to pass back out. The function on the outside that receives this object will need to extract the values to variables to continue to use them.
 
 ## Version control
 
