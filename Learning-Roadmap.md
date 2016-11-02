@@ -20,7 +20,7 @@ Everyone has favourites, try a few.
 
 ## HTML
 
-How to view changes and get the page to auto-reload. Atom has a package for this. There are browser reload extensions also. Once you get to frameworks/npm they also have more advanced server and browser reloaders included.
+How to view changes and get the page to auto-reload. Atom has a package for this. There are browser reload extensions also. Once you get to frameworks/npm they also have more advanced server and browser reloaders included (e.g. Webpack's webpack-dev-server).
 
 ## CSS
 
@@ -37,21 +37,21 @@ Recognising the differences between OOP and Functional styles when you see them
 
 Recognising function declarations vs function statements
 
-Learn for loops, then don't spend too much time before replacing for loops where possible with array.map, array.reduce, array.filter, array.filter, array.some, array.splice, array.slice
+Learn for loops, then don't spend too much time before replacing for loops where possible with array.map, array.reduce, array.filter, array.filter, array.some, array.splice, array.slice etc.
 
 How to use Chrome Dev-Tools to debug and figure out what's happening in your code. also good for HTML and CSS errors and making changes.
 
 CodeWars is a good site for learning algorithms and how to think like a programmer.
 
-## ES6 vs current version
+## ES6 vs ES5
 
 Recognise the different syntax so don't get thrown off.
 
-Babel can be used to allow you to write ES6 and 'transpile' down to a lower version of Javascript for the production deployment.
+Babel can be used to allow you to write ES6 and 'transpile' down to a lower version of Javascript for the production deployment, so good to learn ES6 even though not fully supported by browsers yet.
 
 ## Front-End frameworks
 
-Most Popular? are React (just the front end View framework, does not include a model or controller) and Angular 1 and 2 (full frameworks, distinct from one another)
+Most popular? are React (just the front end View framework, does not include a model or controller) and Angular 1 and 2 (full frameworks, distinct from one another)
 
 ## Node.js
 
