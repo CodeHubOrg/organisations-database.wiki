@@ -12,7 +12,7 @@ It is far easier to get set up, install applications etc with Linux/Mac OS.
 
 ## Editor wars
 
-Get a code editor with syntax highlighting, and ideally code snippets/completion. Good options are Emacs? Atom, Sublime(nag screens), Microsoft Visual Code.
+Get a code editor with syntax highlighting, and ideally code snippets/completion. Good options are Emacs? Atom, Sublime(nag screens), Microsoft Visual Code. Update: just tried Visual Code... the best editor I've used. Almost everything is there out of the box. I suggest trying this one first if you can stomach the fact that it's from M$! ;-)
 
 Code editor should be able to save automatically, without having to CTRL+S all the time.
 
