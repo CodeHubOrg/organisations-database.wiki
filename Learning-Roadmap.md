@@ -18,6 +18,8 @@ Code editor should be able to save automatically, without having to CTRL+S all t
 
 Everyone has favourites, try a few.
 
+ESLint, a code linter plugin, works inside of your code editor. Will advise of inconsistencies and bad form in your code. Really useful to point out mistakes.
+
 ## HTML
 
 How to view changes and get the page to auto-reload. Atom has a package for this. There are browser reload extensions also. Once you get to frameworks/npm they also have more advanced server and browser reloaders included (e.g. Webpack's webpack-dev-server).
