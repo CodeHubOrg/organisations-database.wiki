@@ -6,3 +6,4 @@
 3. [Prerequisites](https://github.com/CodeHubOrg/organisations-database/wiki/Prerequisites)  
 4. [Documentation (Wireframes, applications used etc.)](https://github.com/CodeHubOrg/organisations-database/wiki/Documentation---Wireframes-etc)
 5. [Data Persistence and Moderation](https://github.com/CodeHubOrg/organisations-database/wiki/Data-persistence-and-moderation)
+6. [Backlog and Planning photos - 20 June 2017](https://github.com/CodeHubOrg/organisations-database/wiki/Backlog-and-planning)
