@@ -1,1 +1,0 @@
-![](https://claudialoch.com/logo_pinjs_all/)
