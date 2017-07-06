@@ -6,6 +6,7 @@ Alos, when tasks are completed, ideally people will put a short description here
 
 - *Todo* App Architecture (Node/Express, React, Redux)
 - *Todo* Coding Style
+- *Todo* Visual Style, CSS, Grid system
 - *Todo* Tooling: Web Pack
 - [Data Persistance and Moderation](/CodeHubOrg/organisations-database/wiki/Data-persistence-and-moderation)
 - *Todo* Authentication
