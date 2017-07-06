@@ -4,5 +4,5 @@ Documentation of how the app is put together, so to make it easier for new peopl
 
 Alos, when tasks are completed, ideally people will put a short description here of what they have done, how and why
 
-- App Architecture (React and Redux) *todo*
+- *Todo* App Architecture (React and Redux)
 - [Data Persistance and Moderation](/CodeHubOrg/organisations-database/wiki/Data-persistence-and-moderation)
