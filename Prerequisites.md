@@ -25,5 +25,3 @@ What if you are a beginner at JavaScript and what to catch up? This is a guide w
 
 ### 5. Learn Git 
 - Check out the resources here [https://github.com/CodeHubOrg/discussions/issues/12](https://github.com/CodeHubOrg/discussions/issues/12)
-
-[Todo - Intro to how the app works?]

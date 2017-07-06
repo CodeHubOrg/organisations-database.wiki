@@ -16,4 +16,6 @@ Here is a table with areas to work on that we created a while ago: [Overview](ht
 
 We are at different levels with our JavaScript knowledge, and we each have - or are developing - different areas of expertise. The app is a good way to look at a specific area and deepen your knowledge by applying it to a practical example and, if you want, presenting to others about it. 
 
+Here is a document we put together about [Prerequisites](https://github.com/CodeHubOrg/organisations-database/wiki/Prerequisites) - mainly resources for different levels of JavaScript. You can find more information on our [JS101 site](https://javascript101.co.uk).
+
 We are also happy about online contributions from people who are not attending the JS101 sessions.
