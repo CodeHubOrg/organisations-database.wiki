@@ -1,0 +1,1 @@
+![pinJS logo](https://claudiaread.wordpress.com/wp-admin/post.php?post=1488&action=edit)
