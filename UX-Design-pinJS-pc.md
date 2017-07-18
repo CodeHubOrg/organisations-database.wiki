@@ -1,1 +1,1 @@
-UX Design pinJS pc
+[UX Design pinJS pc](https://claudiaread.files.wordpress.com/2017/07/claudia_pinjs-ux_design_pc.pdf)UX Design pinJS pc
