@@ -1,0 +1,1 @@
+## Authentication with passportjs using GitHub and JWT strategies
